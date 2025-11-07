@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.part-sup{
+    background-color: coral;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.text{
+    font-size: 25px;
+    color: white;
+    padding: 15px;
+}
+.corpo{
+    display: flex;
+    flex-direction: column;
+}
+.primeira_par{
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+.bulba{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_bunba{
+    filter: blur(5px);
+    height: 300px;
+    width: 300px;
+}
+.squar{
+    margin-left: 10px;
+    margin-right: 10px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_aquar{
+    filter: brightness(0%);
+    height: 300px;
+    width: 300px;
+}
+.peg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_peg{
+    filter: contrast(0);
+    height: 300px;
+    width: 300px;
+}
+.segunda_par{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.pika{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_pika{
+     filter: drop-shadow(3px 3px 3px #000);
+    height: 300px;
+    width: 300px;
+}
+.tatu{
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_tatu{
+     filter: grayscale(100%);
+    height: 300px;
+    width: 300px;
+}
+.bola{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 300px;
+}
+.img_bola{
+     filter: invert(100%);
+    height: 300px;
+    width: 300px;
+}
+
+.mask1{
+    clip-path: circle();
+    width: 100px;
+}
+.mash1{
+    width: 100%;
+}
+.texto-img{
+    font-weight:900;
+    font-size: 6rem;
+    text-transform: uppercase;
+    background-image: url('../img/img_5terre.jpg');
+    background-clip: text;
+    -webkit-background-clip: text;
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
